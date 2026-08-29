@@ -1,53 +1,156 @@
-<svg width="360" height="320" viewBox="0 0 360 320" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="cupBody" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#8B5E3C"/>
-      <stop offset="100%" stop-color="#6F4518"/>
-    </linearGradient>
-    <linearGradient id="coffeeTop" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#4A2C17"/>
-      <stop offset="100%" stop-color="#3B2210"/>
-    </linearGradient>
-    <linearGradient id="saucer" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#D9B48F"/>
-      <stop offset="100%" stop-color="#C79A6E"/>
-    </linearGradient>
-  </defs>
+<div align="center">
 
-  <!-- Steam -->
-  <g stroke="#B0B0B0" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.75">
-    <path d="M140,70 C130,55 150,45 140,30 C130,15 150,5 145,-5" />
-    <path d="M180,70 C170,55 190,45 180,30 C170,15 190,5 185,-5" />
-    <path d="M220,70 C210,55 230,45 220,30 C210,15 230,5 225,-5" />
-  </g>
+<img src="brewhub-logo.svg" alt="BrewHub Logo" width="260"/>
 
-  <!-- Saucer -->
-  <ellipse cx="180" cy="270" rx="130" ry="22" fill="url(#saucer)" stroke="#A97C50" stroke-width="3"/>
+# ☕ BrewHub
 
-  <!-- Cup handle -->
-  <path d="M290,140 C340,140 340,210 290,210" fill="none" stroke="url(#cupBody)" stroke-width="18" stroke-linecap="round"/>
+### *Order. Brew. Enjoy.*
 
-  <!-- Cup body -->
-  <path d="M75,90 L285,90 L265,225 C263,245 245,255 220,255 L140,255 C115,255 97,245 95,225 Z"
-        fill="url(#cupBody)" stroke="#5A3814" stroke-width="4"/>
+A full-stack coffee ordering and café management platform, built to bring the café counter online.
 
-  <!-- Coffee surface -->
-  <ellipse cx="180" cy="95" rx="105" ry="16" fill="url(#coffeeTop)"/>
+**`React.js`**  •  **`Spring Boot`**  •  **`MySQL`**  •  **`JWT`**  •  **`WebSocket`**
 
-  <!-- Cup rim highlight -->
-  <ellipse cx="180" cy="95" rx="105" ry="16" fill="none" stroke="#A97C50" stroke-width="4"/>
+</div>
 
-  <!-- BrewHub text on cup -->
-  <text x="180" y="185" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
-        font-size="30" font-weight="bold" fill="#F4E3C1">BrewHub</text>
-  <text x="180" y="208" text-anchor="middle" font-family="Georgia, serif"
-        font-size="13" letter-spacing="3" fill="#E7C79A">ORDER · BREW · ENJOY</text>
+<br>
 
-  <!-- Coffee bean accents -->
-  <g fill="#3B2210">
-    <ellipse cx="130" cy="230" rx="8" ry="12" transform="rotate(-20 130 230)"/>
-    <path d="M130,222 Q130,230 130,238" stroke="#F4E3C1" stroke-width="1.5" fill="none"/>
-    <ellipse cx="230" cy="230" rx="8" ry="12" transform="rotate(20 230 230)"/>
-    <path d="M230,222 Q230,230 230,238" stroke="#F4E3C1" stroke-width="1.5" fill="none"/>
-  </g>
-</svg>
+> ☕ *"From choosing your favorite blend to running the whole café — everything in one place."*
+
+---
+
+## 🌟 About
+
+**BrewHub** digitizes café operations end-to-end. Customers browse the menu, book tables, place orders, and track them live. Staff run the entire café — menu, orders, tables, customers — from a single dashboard.
+
+---
+
+## ✨ Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👤 Customer
+- 🔐 Secure registration & JWT login
+- ☕ Browse the digital menu
+- 🛒 Cart & online ordering
+- 🪑 Table booking
+- 📦 Real-time order tracking
+- 💳 Online payments (Razorpay)
+- 🙋 Profile management
+
+</td>
+<td width="50%" valign="top">
+
+### 👨‍🍳 Staff / Admin
+- 📋 Add, edit & remove menu items
+- 🔄 View & update order status
+- 🪑 Manage table bookings
+- 👥 Manage customer records
+- 📊 Monitor café operations
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technologies |
+|:---|:---|
+| 🎨 **Frontend** | React.js, JavaScript, HTML5, CSS3, Axios, React Router |
+| ⚙️ **Backend** | Java, Spring Boot, Spring Data JPA, Spring Security, REST APIs |
+| 🗄️ **Database** | MySQL |
+| 🔑 **Auth** | JWT |
+| 💳 **Payments** | Razorpay |
+| 🔄 **Real-time** | WebSocket |
+
+---
+
+## 🏗️ Architecture
+
+```
+   React.js UI   ──▶   Spring Boot REST API   ──▶   MySQL + JWT Security
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/yourusername/brewhub.git
+```
+
+### 2️⃣ Run the backend
+```bash
+cd backend
+mvn spring-boot:run
+```
+📍 Runs on `http://localhost:8080`
+
+### 3️⃣ Run the frontend
+```bash
+cd frontend
+npm install
+npm start
+```
+📍 Runs on `http://localhost:3000`
+
+### 4️⃣ Set up the database
+```sql
+CREATE DATABASE brewhub;
+```
+
+Update `application.properties`:
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/brewhub
+spring.datasource.username=root
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+```
+
+---
+
+## 📂 Project Structure
+
+```
+BrewHub/
+├── frontend/          React app (components, pages, services)
+├── backend/           Spring Boot app (Java source, resources)
+└── README.md
+```
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] 🤖 AI-based coffee recommendations
+- [ ] 📱 Mobile app
+- [ ] 🔔 Push notifications
+- [ ] 📊 Sales analytics dashboard
+- [ ] ⭐ Customer reviews & ratings
+- [ ] 🎁 Loyalty & reward points
+- [ ] 🧾 Digital invoicing
+
+---
+
+## 👩‍💻 Developer
+
+**Srinithi S**
+🎓 B.E. Computer Science & Engineering — Java & Web Development
+
+`Java` · `Spring Boot` · `React.js` · `JavaScript` · `MySQL` · `REST API` · `JWT`
+
+---
+
+<div align="center">
+
+### ☕ Order Smart. Brew Fresh. Enjoy More.
+
+If you find this project useful, consider giving it a ⭐
+
+**Made with ❤️ and lots of ☕**
+
+</div>
