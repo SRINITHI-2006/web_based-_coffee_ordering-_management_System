@@ -1,0 +1,123 @@
+<div align="center">
+
+# ☕ BrewHub
+
+**Order. Brew. Enjoy.**
+
+A full-stack coffee ordering and café management platform.
+
+`React.js` · `Spring Boot` · `MySQL` · `JWT`
+
+</div>
+
+---
+
+## About
+
+BrewHub digitizes café operations end-to-end. Customers browse the menu, book tables, place orders, and track them in real time. Staff manage menu items, orders, tables, and customers from one dashboard.
+
+## Features
+
+**For Customers**
+- Secure registration & JWT login
+- Browse the digital menu
+- Cart & online ordering
+- Table booking
+- Real-time order tracking
+- Online payments (Razorpay)
+- Profile management
+
+**For Staff / Admin**
+- Add, edit, and remove menu items
+- View and update order status
+- Manage table bookings
+- Manage customer records
+- Monitor overall café operations
+
+## Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML5, CSS3, Axios, React Router |
+| Backend | Java, Spring Boot, Spring Data JPA, Spring Security, REST APIs |
+| Database | MySQL |
+| Auth | JWT |
+| Payments | Razorpay |
+| Real-time | WebSocket |
+
+## Architecture
+
+```
+React.js UI  →  Spring Boot REST API  →  MySQL + JWT Security
+```
+
+## Getting Started
+
+**1. Clone the repo**
+```bash
+git clone https://github.com/yourusername/brewhub.git
+```
+
+**2. Run the backend**
+```bash
+cd backend
+mvn spring-boot:run
+```
+Runs on `http://localhost:8080`
+
+**3. Run the frontend**
+```bash
+cd frontend
+npm install
+npm start
+```
+Runs on `http://localhost:3000`
+
+**4. Set up the database**
+```sql
+CREATE DATABASE brewhub;
+```
+
+Update `application.properties`:
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/brewhub
+spring.datasource.username=root
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+```
+
+## Project Structure
+
+```
+BrewHub/
+├── frontend/          React app (components, pages, services)
+├── backend/           Spring Boot app (Java source, resources)
+└── README.md
+```
+
+## Roadmap
+
+- [ ] AI-based coffee recommendations
+- [ ] Mobile app
+- [ ] Push notifications
+- [ ] Sales analytics dashboard
+- [ ] Customer reviews & ratings
+- [ ] Loyalty & reward points
+- [ ] Digital invoicing
+
+## Developer
+
+**Srinithi S**
+B.E. Computer Science & Engineering — Java & Web Development
+
+`Java` · `Spring Boot` · `React.js` · `JavaScript` · `MySQL` · `REST API` · `JWT`
+
+---
+
+<div align="center">
+
+If you find this project useful, consider giving it a ⭐
+
+**Made with ❤️ and lots of ☕**
+
+</div>
