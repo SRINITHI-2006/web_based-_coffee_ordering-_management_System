@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="brewhub-logo.svg" alt="BrewHub Logo" width="260"/>
+
 
 # ☕ BrewHub
 
